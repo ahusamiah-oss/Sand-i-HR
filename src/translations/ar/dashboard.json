@@ -1,0 +1,8 @@
+{
+  "welcome_to": "مرحبًا بك في نظام {{company}} للموارد البشرية.",
+  "hero_announcements": "إعلانات رئيسية",
+  "view_all": "عرض الكل",
+  "no_active_announcements": "لا توجد إعلانات نشطة",
+  "location_enabled": "تسجيل الحضور بالموقع مفعّل",
+  "location_requires": "يتطلب تسجيل حضورك أن تكون ضمن {{radius}} متر من {{name}}."
+}

@@ -1,13 +1,98 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --brand-primary: #D4A574;
+  --brand-secondary: #E8B887;
+  --brand-primary-dark: #C49A6C;
+  --app-bg: #f7f1e7;
+  --header-bg: #ffffff;
+  --header-text: #1f2937;
+  --sidebar-bg: #ffffff;
+  --sidebar-text: #374151;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+@layer base {
+  body {
+    @apply text-text-dark;
+    background-color: var(--app-bg);
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  [dir='rtl'] body {
+    font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+  }
+
+  [dir='rtl'] .space-x-2 > :not([hidden]) ~ :not([hidden]),
+  [dir='rtl'] .space-x-3 > :not([hidden]) ~ :not([hidden]),
+  [dir='rtl'] .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 1;
+  }
 }
+
+@layer components {
+  .btn-primary {
+    @apply text-white px-6 py-2 rounded-lg transition-all duration-300 transform hover:scale-105;
+    background-color: var(--brand-primary);
+  }
+
+  .btn-primary:hover {
+    background-color: var(--brand-secondary);
+  }
+  
+  .btn-secondary {
+    @apply border-2 px-6 py-2 rounded-lg hover:text-white transition-all duration-300;
+    border-color: var(--brand-primary);
+    color: var(--brand-primary);
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--brand-primary);
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow duration-300;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 transition-all;
+    --tw-ring-color: color-mix(in srgb, var(--brand-primary) 20%, transparent);
+  }
+
+  .input-field:focus {
+    border-color: var(--brand-primary);
+  }
+  
+  .sidebar-link {
+    @apply flex items-center px-4 py-3 rounded-lg transition-all duration-200;
+    color: var(--sidebar-text);
+  }
+
+  .sidebar-link:hover {
+    color: var(--brand-primary);
+  }
+  
+  .sidebar-link-active {
+    @apply bg-sand-light;
+    color: var(--brand-primary);
+  }
+}
+
+/* Global brand overrides for existing Tailwind utility usage */
+.text-sand { color: var(--brand-primary) !important; }
+.hover\:text-sand:hover { color: var(--brand-primary) !important; }
+.border-sand { border-color: var(--brand-primary) !important; }
+.focus\:ring-sand:focus { --tw-ring-color: color-mix(in srgb, var(--brand-primary) 25%, transparent) !important; }
+.focus\:border-sand:focus { border-color: var(--brand-primary) !important; }
+.bg-sand { background-color: var(--brand-primary) !important; }
+.from-sand { --tw-gradient-from: var(--brand-primary) var(--tw-gradient-from-position) !important; }
+.to-sunset { --tw-gradient-to: var(--brand-secondary) var(--tw-gradient-to-position) !important; }
+.hover\:bg-sunset:hover { background-color: var(--brand-secondary) !important; }

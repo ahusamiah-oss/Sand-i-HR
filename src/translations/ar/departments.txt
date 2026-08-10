@@ -1,0 +1,15 @@
+{
+  "title": "الأقسام",
+  "create": "إنشاء قسم",
+  "edit": "تعديل قسم",
+  "delete": "حذف قسم",
+  "name_en": "اسم القسم (إنجليزي)",
+  "name_ar": "اسم القسم (عربي)",
+  "manager": "مدير القسم",
+  "employees_count": "عدد الموظفين",
+  "description": "الوصف",
+  "no_departments": "لا توجد أقسام",
+  "select_manager": "اختر المدير",
+  "employees_in_dept": "موظفين هذا القسم",
+  "dept_info": "معلومات القسم"
+}

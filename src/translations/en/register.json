@@ -1,0 +1,7 @@
+{
+  "title": "Register",
+  "name": "Full Name",
+  "email": "Email",
+  "password": "Password",
+  "submit": "Create Account"
+}

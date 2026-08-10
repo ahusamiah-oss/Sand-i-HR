@@ -1,0 +1,15 @@
+{
+  "title": "Departments",
+  "create": "Create Department",
+  "edit": "Edit Department",
+  "delete": "Delete Department",
+  "name_en": "Department Name (English)",
+  "name_ar": "Department Name (Arabic)",
+  "manager": "Department Manager",
+  "employees_count": "Number of Employees",
+  "description": "Description",
+  "no_departments": "No departments found",
+  "select_manager": "Select Manager",
+  "employees_in_dept": "Employees in this Department",
+  "dept_info": "Department Information"
+}

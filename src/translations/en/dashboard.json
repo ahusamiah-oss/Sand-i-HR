@@ -1,0 +1,8 @@
+{
+  "welcome_to": "Welcome to {{company}} HR System.",
+  "hero_announcements": "Hero Announcements",
+  "view_all": "View All",
+  "no_active_announcements": "No active announcements",
+  "location_enabled": "Location Check-in is enabled",
+  "location_requires": "Your check-in requires being within {{radius}}m of {{name}}."
+}
